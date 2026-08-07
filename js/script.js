@@ -298,8 +298,8 @@ let defaultProducts = [
     }
 ]
 
-console.log(localStorage);
-localStorage.setItem("defaultProducts", JSON.stringify(defaultProducts));
+// console.log(localStorage);
+// localStorage.setItem("defaultProducts", JSON.stringify(defaultProducts));
 
 function getProducts(parameter = localStorage.getItem("myparameter")) {
     document.querySelector('input').value = parameter;
@@ -369,7 +369,7 @@ function getProducts(parameter = localStorage.getItem("myparameter")) {
 
                     return {
                         name: updatename,
-                        price: updateprice,
+                        price: Number(updateprice),
                         image: updateimage
                     };
 
@@ -415,7 +415,9 @@ function getProducts(parameter = localStorage.getItem("myparameter")) {
         location.reload();
     }
 
-    document.querySelector(".add").onclick = function () {
+    }
+getProducts();
+document.querySelector(".add").onclick = function () {
 
         let name = prompt("Enter Company Name:");
         let price = prompt("Enter Price:");
@@ -423,17 +425,14 @@ function getProducts(parameter = localStorage.getItem("myparameter")) {
 
         let newdata = {
             name: name,
-            price: price,
+            price: Number(price),
             image: img,
         };
 
         let data = JSON.parse(localStorage.getItem("defaultProducts"));
 
         data.push(newdata);
-
         localStorage.setItem("defaultProducts", JSON.stringify(data));
 
         location.reload();
     };
-}
-    getProducts();
