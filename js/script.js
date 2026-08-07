@@ -416,7 +416,7 @@ function getProducts(parameter = localStorage.getItem("myparameter")) {
     }
 
     }
-getProducts();
+
 document.querySelector(".add").onclick = function () {
 
         let name = prompt("Enter Company Name:");
@@ -436,3 +436,4 @@ document.querySelector(".add").onclick = function () {
 
         location.reload();
     };
+getProducts();

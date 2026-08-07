@@ -1,14 +1,11 @@
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
 
 body {
     background: #f5f5f5;
-   
 }
 
 h1 {
@@ -16,7 +13,6 @@ h1 {
     padding: 20px;
     color: black;
 }
-
 
 .container {
     width: 95%;
@@ -34,17 +30,13 @@ h1 {
     width: 120px;
 }
 
-
-
 .center input {
     width: 370px;
     padding: 12px;
     border: 2px solid #ddd;
     border-radius: 5px;
     font-size: 18px;
-
 }
-
 
 .add button {
     padding: 12px 25px;
@@ -85,7 +77,6 @@ section div {
     gap: 20px;
 }
 
-
 main {
     background: white;
     padding: 15px;
@@ -101,7 +92,6 @@ main {
 main:hover {
     transform: translateY(-5px);
 }
-
 
 main h3 {
     margin: 0 0 10px 0;
@@ -135,7 +125,6 @@ main p {
     margin-bottom: 10px;
 }
 
-
 main button {
     width: 100%;
     padding: 8px;
@@ -149,8 +138,53 @@ main button {
     transition: 0.2s;
 }
 
-
-
 main button:hover {
     background: #f57c00;
+}
+
+@media (max-width: 576px) {
+
+    .container {
+        width: 95%;
+        display: grid;
+        grid-template-columns: 100px 1fr 100px;
+        align-items: center;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .center {
+        width: 100%;
+    }
+
+    .center input {
+        width: 100%;
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .add {
+        width: 100px;
+    }
+
+    .add button {
+        width: 100px;
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    /* 2 Products Per Row */
+    section div {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
 }
